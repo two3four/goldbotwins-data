@@ -1,0 +1,53 @@
+{
+"updated": 1796837137.3588245,
+"open_trades": 0,
+"days": [
+{
+"day": "2026-12-07",
+"trades": 6,
+"wins": 4,
+"net_usd": 23.46,
+"bots": {
+"Burst": -1.55,
+"Fade": 25.0
+}
+},
+{
+"day": "2026-12-08",
+"trades": 23,
+"wins": 16,
+"net_usd": 15.2,
+"bots": {
+"Fib": 0.2,
+"Burst": -3.27,
+"Fade": 15.98,
+"Micro": 2.29
+}
+},
+{
+"day": "2026-12-09",
+"trades": 20,
+"wins": 11,
+"net_usd": 4.37,
+"bots": {
+"Burst": 0.29,
+"Micro": -5.0,
+"Fade": 9.07
+}
+}
+],
+"partners": [
+{
+"name": "Partner 1",
+"days": [
+{
+"day": "2026-12-09",
+"trades": 15,
+"wins": 8,
+"net_usd": 9.06
+}
+]
+}
+],
+"signup": "https://one.exnessonelink.com/a/qbuiotq394"
+}
