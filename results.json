@@ -1,5 +1,5 @@
 {
-"updated": 1797008203.0868182,
+"updated": 1797008701.6163116,
 "open_trades": 0,
 "days": [
 {
@@ -71,15 +71,15 @@
 },
 {
 "day": "2026-12-10",
-"trades": 17,
-"wins": 12,
-"net_usd": -78.35
+"trades": 33,
+"wins": 24,
+"net_usd": -39.07
 },
 {
 "day": "2026-12-11",
-"trades": 20,
-"wins": 10,
-"net_usd": -41.78
+"trades": 27,
+"wins": 16,
+"net_usd": 25.37
 }
 ]
 }
