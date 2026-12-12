@@ -1,5 +1,5 @@
 {
-"updated": 1797056009.1124928,
+"updated": 1797056626.655015,
 "open_trades": 0,
 "days": [
 {
@@ -68,6 +68,36 @@
 }
 }
 ],
-"partners": [],
+"partners": [
+{
+"name": "Partner 1",
+"days": [
+{
+"day": "2026-12-09",
+"trades": 15,
+"wins": 8,
+"net_usd": 9.06
+},
+{
+"day": "2026-12-10",
+"trades": 33,
+"wins": 24,
+"net_usd": -39.07
+},
+{
+"day": "2026-12-11",
+"trades": 49,
+"wins": 36,
+"net_usd": 167.03
+},
+{
+"day": "2026-12-12",
+"trades": 1,
+"wins": 1,
+"net_usd": 2.65
+}
+]
+}
+],
 "signup": "https://one.exnessonelink.com/a/qbuiotq394"
 }
