@@ -1,6 +1,6 @@
 {
-"updated": 1797260243.867734,
-"open_trades": 1,
+"updated": 1797260870.5687292,
+"open_trades": 0,
 "days": [
 {
 "day": "2026-12-07",
@@ -69,12 +69,12 @@
 },
 {
 "day": "2026-12-14",
-"trades": 20,
-"wins": 14,
-"net_usd": -8.76,
+"trades": 21,
+"wins": 15,
+"net_usd": -7.46,
 "bots": {
 "Burst": -1.03,
-"Fib": 2.76,
+"Fib": 4.06,
 "Fade": -14.72,
 "Manual": 4.23
 }
