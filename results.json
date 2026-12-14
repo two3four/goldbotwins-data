@@ -1,5 +1,5 @@
 {
-"updated": 1797236341.6353054,
+"updated": 1797236966.2934303,
 "open_trades": 1,
 "days": [
 {
@@ -115,7 +115,14 @@
 },
 {
 "name": "Partner 2",
-"days": []
+"days": [
+{
+"day": "2026-12-14",
+"trades": 1,
+"wins": 1,
+"net_usd": 0.12
+}
+]
 }
 ],
 "signup": "https://one.exnessonelink.com/a/qbuiotq394"
