@@ -1,6 +1,6 @@
 {
-"updated": 1797210135.7279496,
-"open_trades": 1,
+"updated": 1797210760.4851909,
+"open_trades": 0,
 "days": [
 {
 "day": "2026-12-07",
@@ -66,6 +66,15 @@
 "bots": {
 "Fade": 2.42
 }
+},
+{
+"day": "2026-12-14",
+"trades": 1,
+"wins": 1,
+"net_usd": 0.01,
+"bots": {
+"Burst": 0.01
+}
 }
 ],
 "partners": [
@@ -95,6 +104,12 @@
 "trades": 1,
 "wins": 1,
 "net_usd": 2.65
+},
+{
+"day": "2026-12-14",
+"trades": 1,
+"wins": 1,
+"net_usd": 0.02
 }
 ]
 },
