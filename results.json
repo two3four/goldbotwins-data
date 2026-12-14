@@ -1,6 +1,6 @@
 {
-"updated": 1797245118.0687273,
-"open_trades": 1,
+"updated": 1797245746.1132805,
+"open_trades": 0,
 "days": [
 {
 "day": "2026-12-07",
@@ -69,11 +69,11 @@
 },
 {
 "day": "2026-12-14",
-"trades": 5,
-"wins": 4,
-"net_usd": 1.73,
+"trades": 6,
+"wins": 5,
+"net_usd": 2.03,
 "bots": {
-"Burst": 0.61,
+"Burst": 0.92,
 "Fib": 1.11
 }
 }
@@ -108,9 +108,9 @@
 },
 {
 "day": "2026-12-14",
-"trades": 5,
-"wins": 4,
-"net_usd": 4.15
+"trades": 6,
+"wins": 5,
+"net_usd": 4.87
 }
 ]
 },
@@ -119,9 +119,9 @@
 "days": [
 {
 "day": "2026-12-14",
-"trades": 2,
-"wins": 2,
-"net_usd": 0.17
+"trades": 3,
+"wins": 3,
+"net_usd": 0.2
 }
 ]
 }
